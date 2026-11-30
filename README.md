@@ -4,7 +4,11 @@ Repository containing a 3d printer digital twin (shadow) setup to be used at the
 
 the main components are shown below (TODO: update image concerning reconfigurability)
 
+Original configuration:
 <img src="images/component-diagram-overview.png" alt="Component diagram overview" />
+
+New, alternative configuration:
+<img src="images/component-diagram-overview-reconfigured.png" alt="Component diagram overview" />
 
 ## Configurability
 
