@@ -2,7 +2,7 @@
 
 Repository containing a 3d printer digital twin (shadow) setup to be used at the 2nd Next-gen DT Engineering workshop
 
-the main components are shown below (TODO: update image concerning reconfigurability)
+the main components are shown below.
 
 Original configuration:
 <img src="images/component-diagram-overview.png" alt="Component diagram overview" />
